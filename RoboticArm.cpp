@@ -31,7 +31,7 @@ void RoboticArm::release() {
 	sujetar = false;
 }
 
-void RoboticArm::move(double nxm double ny, double nz){
+void RoboticArm::move(double nx, double ny, double nz){
 	x = nx;
 	y = ny;
 	z = nz;
